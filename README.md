@@ -4,4 +4,4 @@ you need html to APK builder the app icon looks like a files of html and APK fil
 step 2 you need to name whatever you want
 step 3 make it Landscreen and don't add admob
 And mark as game on corner step 
-Enjoy
+Enjoy and also the html is at{velocityxracing.html}
